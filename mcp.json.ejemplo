@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "calendario": {
+      "command": "/Users/TU_USUARIO/.local/bin/uv",
+      "args": ["run", "--script", "/Users/TU_USUARIO/mcp-calendario/calendario_mcp.py"],
+      "env": { "MCP_CAL_MOTOR": "auto" }
+    }
+  }
+}
